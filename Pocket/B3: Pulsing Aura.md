@@ -10,7 +10,7 @@
 
 ![decklist](../!Images/Pocket/B3:%20Pulsing%20Aura/Mega%20Sceptile%20ex.png)
 
-# Suicune-Baxcalibur
+# Suicune/Baxcalibur
 
 **Power:** B tier - High
 
